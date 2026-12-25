@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="9" height="6" tilewidth="16" tileheight="16" infinite="0" nextlayerid="11" nextobjectid="21">
+ <properties>
+  <property name="maxCardLevel" type="int" value="4"/>
+  <property name="minCardLevel" type="int" value="3"/>
+  <property name="music" value="Amethyst 3.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/dormitory_room.tsx"/>
+ <group id="2" name="_Background">
+  <layer id="1" name="Floor and walls" width="9" height="6">
+   <data encoding="base64" compression="zlib">
+   eJxjYmBgYCKAGQcBZmNgWADCIDYxAABV7AGB
+  </data>
+  </layer>
+  <layer id="6" name="Furniture" width="9" height="6">
+   <data encoding="base64" compression="zlib">
+   eJxjYEAAZihmYUAFrEhsDijmhPL5gJgfiLkYcANhIBbBI08K4CZSHQBF2ACC
+  </data>
+  </layer>
+  <layer id="7" name="Furniture and wall decorations" width="9" height="6">
+   <data encoding="base64" compression="zlib">
+   eJxjYGBgYGfADnCJIwMeIOYlQh29AQAabAAo
+  </data>
+  </layer>
+ </group>
+ <objectgroup color="#ff0000" id="3" name="_Walls">
+  <object id="1" x="0" y="0" width="144" height="16"/>
+  <object id="3" x="48" y="16" width="48" height="16"/>
+  <object id="11" x="128" y="64" width="16" height="32"/>
+  <object id="12" x="0" y="80" width="96" height="16"/>
+  <object id="13" x="112" y="16" width="32" height="16"/>
+  <object id="14" x="0" y="16" width="16" height="32"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="10" name="_Items">
+  <object id="20" template="templates/item.tx" name="dormRoomNw" x="96" y="16">
+   <properties>
+    <property name="id" type="int" value="49"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="4" name="_Interactables">
+  <object id="17" template="templates/interactable.tx" name="trashCan2" x="128" y="64"/>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="9" name="_PortalExits">
+  <object id="18" template="templates/portal.tx" name="spawn" x="112" y="64"/>
+  <object id="19" template="templates/portal.tx" name="entrance" x="96" y="64">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="5" name="_PortalEntrances">
+  <object id="7" template="templates/portal.tx" name="exit" x="96" y="80" width="32" height="16">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="dormitory.tmx"/>
+    <property name="to portal" value="nw room"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="8" name="_NPCs">
+  <object id="16" template="templates/npc.tx" name="pigtailBoy" x="32" y="48">
+   <properties>
+    <property name="condition" value="pigtailChapter == 3 || pigtailChapter == 4"/>
+    <property name="is roaming" type="bool" value="true"/>
+    <property name="roam distance" type="int" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

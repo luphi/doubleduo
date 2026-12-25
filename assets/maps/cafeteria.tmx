@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="18" height="18" tilewidth="16" tileheight="16" infinite="0" nextlayerid="15" nextobjectid="58">
+ <properties>
+  <property name="maxCardLevel" type="int" value="4"/>
+  <property name="minCardLevel" type="int" value="3"/>
+  <property name="music" value="Amethyst 3.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/cafeteria.tsx"/>
+ <group id="3" name="_Background">
+  <layer id="1" name="Floor" width="18" height="18">
+   <data encoding="base64" compression="zlib">
+   eJxjYBhcgHEUj+JhhJmphJlGMQZmZWBIAGEQm1oAAD9FAkE=
+  </data>
+  </layer>
+  <layer id="4" name="Railings, walls, and floor decorations" width="18" height="18">
+   <data encoding="base64" compression="zlib">
+   eJyTZGBgkBxEmFqAC4sYJxAzYhFnhMphMaOBH4s4Hx5z+LCIA81oEMEiLozHHGEs4kAzGrD5i1SAy1+kAlz+IhUMZ3+xAGlq4MEGxEnEEkAsRiW7RalkDjYAAE+hCww=
+  </data>
+  </layer>
+  <layer id="5" name="Tables, chairs, and trees" width="18" height="18">
+   <data encoding="base64" compression="zlib">
+   eJxjYKAO4KAS5qUSBgEBIGYDYnYom4ECcW4g5qFQnFoAlztJVY/PnbD4QDeHFH8hxye6WaS4E6YfZh4h9fjciZw+iFE/CkYWAACihAS1
+  </data>
+  </layer>
+ </group>
+ <group id="2" name="_Foreground"/>
+ <objectgroup color="#ff0000" id="6" name="_Walls">
+  <object id="14" x="0" y="240" width="224" height="16"/>
+  <object id="15" x="208" y="256" width="16" height="16"/>
+  <object id="19" x="0" y="0" width="288" height="48"/>
+  <object id="27" x="272" y="48" width="16" height="144"/>
+  <object id="28" x="0" y="48" width="16" height="144"/>
+  <object id="29" x="32" y="144" width="32" height="32"/>
+  <object id="30" x="32" y="96" width="32" height="32"/>
+  <object id="31" x="32" y="48" width="32" height="32"/>
+  <object id="32" x="128" y="48" width="32" height="32"/>
+  <object id="33" x="80" y="48" width="16" height="48"/>
+  <object id="34" x="192" y="48" width="16" height="48"/>
+  <object id="35" x="224" y="48" width="32" height="32"/>
+  <object id="36" x="224" y="96" width="32" height="32"/>
+  <object id="37" x="224" y="144" width="32" height="32"/>
+  <object id="38" x="128" y="112" width="32" height="64"/>
+  <object id="39" x="160" y="128" width="16" height="32"/>
+  <object id="40" x="112" y="128" width="16" height="32"/>
+  <object id="41" x="272" y="272" width="16" height="16"/>
+  <object id="42" x="0" y="272" width="240" height="16"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="14" name="_Items">
+  <object id="56" template="templates/item.tx" name="cafeteriaNortheast" x="256" y="48">
+   <properties>
+    <property name="id" type="int" value="51"/>
+   </properties>
+  </object>
+  <object id="57" template="templates/item.tx" name="cafeteriaNorthwest" x="16" y="48">
+   <properties>
+    <property name="id" type="int" value="52"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="11" name="_Interactables">
+  <object id="24" template="templates/interactable.tx" name="theHotDogNazi" x="192" y="240">
+   <properties>
+    <property name="type" value="npc proxy"/>
+   </properties>
+  </object>
+  <object id="25" template="templates/interactable.tx" name="theHotDogNazi" x="208" y="256">
+   <properties>
+    <property name="type" value="npc proxy"/>
+   </properties>
+  </object>
+  <object id="26" template="templates/interactable.tx" name="chef" x="96" y="240">
+   <properties>
+    <property name="type" value="npc proxy"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="13" name="_PortalExits">
+  <object id="47" template="templates/portal.tx" name="entrance" x="240" y="256">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="48" template="templates/portal.tx" name="spawn" x="256" y="256">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="7" name="_PortalEntrances">
+  <object id="18" template="templates/portal.tx" name="exit" x="240" y="272" width="32" height="16">
+   <properties>
+    <property name="direction" value="north"/>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="cafeteria_path.tmx"/>
+    <property name="to portal" value="north entrance"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="8" name="_NPCs">
+  <object id="20" template="templates/npc.tx" name="theHotDogNazi" x="192" y="256">
+   <properties>
+    <property name="direction" value="east"/>
+    <property name="is turning" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="21" template="templates/npc.tx" name="chef" x="96" y="256">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="43" template="templates/npc.tx" name="hotDogFan0" x="160" y="64">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="44" template="templates/npc.tx" name="hotDogFan1" x="160" y="48">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="45" template="templates/npc.tx" name="hotDogFan2" x="112" y="48">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="46" template="templates/npc.tx" name="hotDogFan3" x="112" y="64">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="49" template="templates/npc.tx" name="afraidOfLightning" x="16" y="160">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="50" template="templates/npc.tx" name="generic8" x="256" y="160">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="51" template="templates/npc.tx" name="generic7" x="64" y="48">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="52" template="templates/npc.tx" name="generic9" x="208" y="112">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="53" template="templates/npc.tx" name="generic6" x="64" y="160">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="54" template="templates/npc.tx" name="generic5" x="64" y="144">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="55" template="templates/npc.tx" name="generic2" x="256" y="112">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="29" height="28" tilewidth="16" tileheight="16" infinite="0" nextlayerid="10" nextobjectid="51">
+ <editorsettings>
+  <export format="tmx"/>
+ </editorsettings>
+ <properties>
+  <property name="maxCardLevel" type="int" value="7"/>
+  <property name="minCardLevel" type="int" value="5"/>
+  <property name="music" value="Amethyst 2.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/front_gate.tsx"/>
+ <group id="2" name="_Background">
+  <layer id="1" name="Floor and railings" width="29" height="28">
+   <data encoding="base64" compression="zlib">
+   eJztldEKwjAMRaNjFpGqD33o5+xT/VQ7WDFckjQB2UAULs6ty/EmaUq0/+fi0LXpRvQaaV1XN3niogp7d411ckhilk0RZg0yJc6IWcn2OTUl+EYmcqxca7XgzMTWle23xORcy6f0DHM7QS4knx6WxUdmAqbk08vk9et56+9EfNYAU+slrZ6WzyrEiCpaT2kPROsa9SnlLMJF5sinNHe0HBd4VhXmyGd01iFfm0OjvkVfuA80vjb7EsSw+pYz+b37QM+mDD61ebuuezhies6LX5Ant7Mz1uzMrbVn+/3omY1nsDWDeX/x6+xkZvr0M/Y+/y9nouUA0d46uof/+q7eUyEh8Q==
+  </data>
+  </layer>
+  <layer id="7" name="Other railings and curbs" width="29" height="28">
+   <data encoding="base64" compression="zlib">
+   eJxjYBgFo2AUjIJRMApGwSgYBYMVcKBhXGKjAAFYBgCPAtoBAIKfALU=
+  </data>
+  </layer>
+ </group>
+ <objectgroup color="#ff0000" id="3" name="_Walls">
+  <object id="1" x="0" y="0" width="160" height="272"/>
+  <object id="2" x="304" y="0" width="160" height="272"/>
+  <object id="3" x="304" y="304" width="160" height="48"/>
+  <object id="4" x="0" y="304" width="160" height="48"/>
+  <object id="5" x="160" y="336" width="64" height="16"/>
+  <object id="6" x="0" y="352" width="464" height="96"/>
+  <object id="27" x="0" y="272" width="144" height="32"/>
+  <object id="28" x="320" y="272" width="144" height="32"/>
+  <object id="40" x="240" y="336" width="64" height="16"/>
+  <object id="43" x="192" y="64" width="80" height="208"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="9" name="_Items">
+  <object id="49" template="templates/item.tx" name="frontGateSouthwest" x="160" y="320">
+   <properties>
+    <property name="id" type="int" value="62"/>
+   </properties>
+  </object>
+  <object id="50" template="templates/item.tx" name="frontGateSoutheast" x="288" y="320">
+   <properties>
+    <property name="id" type="int" value="63"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="8" name="_PortalExits">
+  <object id="30" template="templates/portal.tx" name="spawn" x="224" y="16"/>
+  <object id="31" template="templates/portal.tx" name="entrance 1" x="160" y="16"/>
+  <object id="32" template="templates/portal.tx" name="entrance 2" x="176" y="16"/>
+  <object id="33" template="templates/portal.tx" name="entrance 3" x="192" y="16"/>
+  <object id="34" template="templates/portal.tx" name="entrance 4" x="208" y="16"/>
+  <object id="35" template="templates/portal.tx" name="entrance 5" x="224" y="16"/>
+  <object id="36" template="templates/portal.tx" name="entrance 6" x="240" y="16"/>
+  <object id="37" template="templates/portal.tx" name="entrance 7" x="256" y="16"/>
+  <object id="38" template="templates/portal.tx" name="entrance 8" x="272" y="16"/>
+  <object id="39" template="templates/portal.tx" name="entrance 9" x="288" y="16"/>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="4" name="_PortalEntrances">
+  <object id="9" template="templates/portal.tx" name="exit 1" x="160" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="south entrance 1"/>
+   </properties>
+  </object>
+  <object id="10" template="templates/portal.tx" name="exit 2" x="176" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="south entrance 2"/>
+   </properties>
+  </object>
+  <object id="11" template="templates/portal.tx" name="exit 3" x="192" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="south entrance 3"/>
+   </properties>
+  </object>
+  <object id="12" template="templates/portal.tx" name="exit 4" x="208" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="south entrance 4"/>
+   </properties>
+  </object>
+  <object id="13" template="templates/portal.tx" name="exit 5" x="224" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="south entrance 5"/>
+   </properties>
+  </object>
+  <object id="14" template="templates/portal.tx" name="exit 6" x="240" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="south entrance 6"/>
+   </properties>
+  </object>
+  <object id="15" template="templates/portal.tx" name="exit 7" x="256" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="south entrance 7"/>
+   </properties>
+  </object>
+  <object id="16" template="templates/portal.tx" name="exit 8" x="272" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="south entrance 8"/>
+   </properties>
+  </object>
+  <object id="17" template="templates/portal.tx" name="exit 9" x="288" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="south entrance 9"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="5" name="_NPCs">
+  <object id="29" template="templates/npc.tx" name="stopQuotingPapa" x="144" y="272">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="41" template="templates/npc.tx" name="gateGuard" x="224" y="336"/>
+  <object id="42" template="templates/npc.tx" name="hopefulLyrics" x="304" y="288">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="44" template="templates/npc.tx" name="generic9" x="304" y="272">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="45" template="templates/npc.tx" name="generic8" x="144" y="288">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="46" template="templates/npc.tx" name="generic4" x="240" y="48">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="47" template="templates/npc.tx" name="generic5" x="256" y="48">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="48" template="templates/npc.tx" name="generic11" x="224" y="272">
+   <properties>
+    <property name="is roaming" type="bool" value="true"/>
+    <property name="roam distance" type="int" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

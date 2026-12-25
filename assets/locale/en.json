@@ -1,0 +1,713 @@
+{
+    "language" : "en",
+    "codepoints" : "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~",
+    "strings" :
+    [
+        { "..." : "" },
+        { "(PICKED UP A CARD.)" : ""},
+        { "(YOU FOUND A CARD ON THE GROUND.)" : "" },
+        { "100% TIME" : "" },
+        { "1F" : "" },
+        { "2F" : "" },
+        { "3F" : "" },
+        { "ACTION" : "" },
+        { "ANIMATIONS" : "" },
+        { "ANY% TIME" : "" },
+        { "ARE YOU SURE?" : "" },
+        { "AUDIO" : "" },
+        { "AUTOSAVE" : "" },
+        { "B1F" : "" },
+        { "BACK" : "" },
+        { "BACKSPACE" : "" },
+        { "BALLROOM" : "" },
+        { "BASEMENT" : "" },
+        { "BOTTOM FACE BUTTON" : "" },
+        { "CAFETERIA" : "" },
+        { "CAFETERIA PATH" : "" },
+        { "CANCEL" : "" },
+        { "CANNOT CONTINUE WITH THE POST-GAME DUE TO A DRAW." : "" },
+        { "CAPS LOCK" : "" },
+        { "CARD" : "" },
+        { "CARD ACQUIRED" : "" },
+        { "CARD LEVELS" : "" },
+        { "CARD LOST" : "" },
+        { "CARD WON" : "" },
+        { "CARDS" : "" },
+        { "CARDS ROOM" : "" },
+        { "CAVE 1F" : "" },
+        { "CAVE 2F" : "" },
+        { "CAVE 3F" : "" },
+        { "CHALLENGE" : "" },
+        { "CHANGE VALUE" : "" },
+        { "CHAPTER" : "" },
+        { "CHOOSE A CARD YOU WANT" : "" },
+        { "CLEAR LOGS" : "" },
+        { "COMBO" : "" },
+        { "DARK" : "" },
+        { "DATA SAVED" : "" },
+        { "DELETE" : "" },
+        { "DELETE SAVES" : "" },
+        { "DEV" : "" },
+        { "DEV MENU" : "" },
+        { "DEV ROOM" : "" },
+        { "DIFFICULTY" : "" },
+        { "DISMISS" : "" },
+        { "DONE" : "" },
+        { "DORM PATH" : "" },
+        { "DORM SECRET" : "" },
+        { "DORMITORY" : "" },
+        { "DOWN" : "" },
+        { "DOWN ARROW" : "" },
+        { "DRAW" : "" },
+        { "D-PAD DOWN" : "" },
+        { "D-PAD LEFT" : "" },
+        { "D-PAD RIGHT" : "" },
+        { "D-PAD UP" : "" },
+        { "E DORM ROOM" : "" },
+        { "E INFIRM ROOM" : "" },
+        { "EASY" : "" },
+        { "ELEMENTAL" : "" },
+        { "ELEVATOR" : "" },
+        { "END" : "" },
+        { "ENTER" : "" },
+        { "ESCAPE" : "" },
+        { "EXIT" : "" },
+        { "EXIT?" : "" },
+        { "F1" : "" },
+        { "F10" : "" },
+        { "F11" : "" },
+        { "F12" : "" },
+        { "F2" : "" },
+        { "F3" : "" },
+        { "F4" : "" },
+        { "F5" : "" },
+        { "F6" : "" },
+        { "F7" : "" },
+        { "F8" : "" },
+        { "F9" : "" },
+        { "FAILED TO ADD A CARD TO THE PLAYER'S DECK BECAUSE THE CARD ID IS INVALID." : "" },
+        { "FAILED TO APPLY CARD PARAMETERS." : "" },
+        { "FAILED TO BEGIN BOARD SLOT SELECTION BECAUSE THE BOARD IS FULL." : "" },
+        { "FAILED TO BEGIN THE OPPONENT'S TURN." : "" },
+        { "FAILED TO CHOOSE A FIRST TURN." : "" },
+        { "FAILED TO DELETE SAVE SLOT " : "" },
+        { "FAILED TO LOAD INTO MAP: " : "" },
+        { "FAILED TO LOAD NECESSARY RESOURCES FROM MAP: " : "" },
+        { "FAILED TO LOAD THE CHARACTERS TEXTURE." : "" },
+        { "FAILED TO PERFORM OPPONENT TURN. SEE LOG FOR DETAILS." : "" },
+        { "FAILED TO PLAY A CARD ON THE BOARD. SEE LOG FOR DETAILS." : "" },
+        { "FAILED TO RANDOMLY SELECT CARDS." : "" },
+        { "FAILED TO REMOVE A CARD FROM THE PLAYER'S DECK BECAUSE NO COPIES EXIST." : "" },
+        { "FAILED TO REMOVE A CARD FROM THE PLAYER'S DECK BECAUSE THE CARD ID IS INVALID." : "" },
+        { "FAILED TO REMOVE CARD. CANNOT RECOVER." : "" },
+        { "FAILED TO SPAWN PLAYER IN MAP: " : "" },
+        { "FAILED TO WRITE CODEPOINTS. UNABLE TO SAVE TO FILE: " : "" },
+        { "FAILED TO WRITE CONFIGURATION TO DISK. CHANGES WILL BE LOST ON RESTART." : "" },
+        { "FAILED TO WRITE SAVE TO DISK." : "" },
+        { "FLY" : "" },
+        { "FONT SIZE" : "" },
+        { "FORFEIT" : "" },
+        { "FORFEIT?" : "" },
+        { "FRONT GATE" : "" },
+        { "FULLSCREEN" : "" },
+        { "GAMEPAD" : "" },
+        { "HALL 1F" : "" },
+        { "HALL 2F" : "" },
+        { "HARD" : "" },
+        { "HIDE CURSOR" : "" },
+        { "HINT" : "" },
+        { "HOLD TO RUN" : "" },
+        { "HOLD TO WALK" : "" },
+        { "HOME" : "" },
+        { "HOW MANY DO YOU WANT TO TOSS?" : "" },
+        { "INFIRMARY" : "" },
+        { "INFIRMARY PATH" : "" },
+        { "INPUT PROMPTS" : "" },
+        { "INSERT" : "" },
+        { "JOYSTICK" : "" },
+        { "KEYBOARD" : "" },
+        { "KEYPAD +" : "" },
+        { "KEYPAD -" : "" },
+        { "KEYPAD ." : "" },
+        { "KEYPAD /" : "" },
+        { "KEYPAD 0" : "" },
+        { "KEYPAD 1" : "" },
+        { "KEYPAD 2" : "" },
+        { "KEYPAD 3" : "" },
+        { "KEYPAD 4" : "" },
+        { "KEYPAD 5" : "" },
+        { "KEYPAD 6" : "" },
+        { "KEYPAD 7" : "" },
+        { "KEYPAD 8" : "" },
+        { "KEYPAD 9" : "" },
+        { "KEYPAD =" : "" },
+        { "KEYPAD ENTER" : "" },
+        { "LANGUAGE" : "" },
+        { "LEFT" : "" },
+        { "LEFT ALT" : "" },
+        { "LEFT ARROW" : "" },
+        { "LEFT CONTROL" : "" },
+        { "LEFT FACE BUTTON" : "" },
+        { "LEFT SHIFT" : "" },
+        { "LEFT SHOULDER" : "" },
+        { "LEFT SUPER" : "" },
+        { "LEFT THUMB" : "" },
+        { "LEFT TRIGGER" : "" },
+        { "LIBRARY" : "" },
+        { "LIBRARY PATH" : "" },
+        { "LIGHT" : "" },
+        { "LOAD" : "" },
+        { "LOGS CLEARED" : "" },
+        { "LOSSES" : "" },
+        { "MAP" : "" },
+        { "MEDIUM" : "" },
+        { "MENU" : "" },
+        { "MIDDLE" : "" },
+        { "MOVE" : "" },
+        { "MUSIC VOLUME" : "" },
+        { "NE CLASSROOM" : "" },
+        { "NEW GAME" : "" },
+        { "NEW SLOT" : "" },
+        { "NEXT" : "" },
+        { "NO" : "" },
+        { "NO MAP IDENTIFIED. THE OVERWORLD CANNOT LOAD." : "" },
+        { "NUM LOCK" : "" },
+        { "NW CLASSROOM" : "" },
+        { "OFF" : "" },
+        { "OFFICE 3F" : "" },
+        { "OK" : "" },
+        { "ON" : "" },
+        { "ONE-OF-A-KIND" : "" },
+        { "OPEN" : "" },
+        { "OTHER RULES" : "" },
+        { "PAGE DOWN" : "" },
+        { "PAGE UP" : "" },
+        { "PARKING" : "" },
+        { "PARKING PATH" : "" },
+        { "PAUSE" : "" },
+        { "PERMISSIONS" : "" },
+        { "PICK UP" : "" },
+        { "PLAY A GAME?" : "" },
+        { "PLAY TIME" : "" },
+        { "PLUS" : "" },
+        { "USE A GAMEPAD" : "" },
+        { "PRESS A BUTTON" : "" },
+        { "PRESS A KEY" : "" },
+        { "PREVIOUS MAP UNKNOWN. CHOOSE A FLOOR TO EXIT." : "" },
+        { "PRINT SCREEN" : "" },
+        { "PROGRAM" : "" },
+        { "PROMENADE" : "" },
+        { "QUAD" : "" },
+        { "QUAD PATH" : "" },
+        { "QUIT" : "" },
+        { "RANDOM" : "" },
+        { "READ" : "" },
+        { "RECEPTION GATE" : "" },
+        { "RIGHT" : "" },
+        { "RIGHT ALT" : "" },
+        { "RIGHT ARROW" : "" },
+        { "RIGHT CONTROL" : "" },
+        { "RIGHT FACE BUTTON" : "" },
+        { "RIGHT SHIFT" : "" },
+        { "RIGHT SHOULDER" : "" },
+        { "RIGHT SUPER" : "" },
+        { "RIGHT THUMB" : "" },
+        { "RIGHT TRIGGER" : "" },
+        { "RULES" : "" },
+        { "RUN ON CANCEL" : "" },
+        { "SAME" : "" },
+        { "SAME WALL" : "" },
+        { "SAVE" : "" },
+        { "SCREEN HEIGHT" : "" },
+        { "SCREEN WIDTH" : "" },
+        { "SCROLL LOCK" : "" },
+        { "SE CLASSROOM" : "" },
+        { "SELECT" : "" },
+        { "SELECT CARDS" : "" },
+        { "SETTINGS" : "" },
+        { "SILVER" : "" },
+        { "SILVER LOBBY" : "" },
+        { "SKIP" : "" },
+        { "SKIP?" : "" },
+        { "SLOT " : "" },
+        { "START" : "" },
+        { "SOUND VOLUME" : "" },
+        { "SPACE" : "" },
+        { "STATUS" : "" },
+        { "SUDDEN DEATH" : "" },
+        { "SW CLASSROOM" : "" },
+        { "TAB" : "" },
+        { "TALK" : "" },
+        { "THEME" : "" },
+        { "TILT A JOYSTICK" : "" },
+        { "TIMED OUT" : "" },
+        { "TIMED OUT WHILE CHOOSING THE OPPONENT'S MOVE." : "" },
+        { "TO CAFETERIA" : "" },
+        { "TO DORMITORY" : "" },
+        { "TO FRONT GATE" : "" },
+        { "TO HALL" : "" },
+        { "TO INFIRMARY" : "" },
+        { "TO LIBRARY" : "" },
+        { "TO PARKING" : "" },
+        { "TO QUAD" : "" },
+        { "TO TRAINING CENTER" : "" },
+        { "TOP FACE BUTTON" : "" },
+        { "TRAINING CENTER" : "" },
+        { "TRAINING DECK" : "" },
+        { "TRAINING PATH" : "" },
+        { "TUTORIAL" : "" },
+        { "UNIQUE CARD?" : "" },
+        { "UNKNOWN MAP" : "" },
+        { "UP" : "" },
+        { "UP ARROW" : "" },
+        { "USE" : "" },
+        { "W DORM ROOM" : "" },
+        { "W INFIRM ROOM" : "" },
+        { "WHICH FLOOR DO YOU WANT?" : "" },
+        { "WINS" : "" },
+        { "WROTE CODEPOINTS TO: " : "" },
+        { "YES" : "" },
+        { "YOU LOSE" : ""  },
+        { "YOU WIN" : "" },
+
+
+
+
+
+        { "A DREAM..." : "" },
+        { "IT'S SOMETHING YOU DO FOR YOURSELF, NOT FOR OTHERS." : "" },
+
+        { "WHY IS THIS ROOM HERE?" : "" },
+        { "BECAUSE IT EXISTED." : "" },
+
+        { "THERE'S NOTHING IN THIS CAVE WORTH DYING FOR! DO NOT GO BEYOND THIS POINT." : "" },
+
+        { "A NORMAL TRASH CAN." : "" },
+
+        { "IT'S JUST A TRASH CAN." : "" },
+
+        { "A PERFECTLY NORMAL TRASH CAN." : "" },
+
+        { "NOTHING SPECIAL TO SEE HERE, JUST A TRASH CAN." : "" },
+
+        { "TRAINER TIPS" : "" },
+        { "NO STEALING OF CARDS FROM OTHER STUDENTS!" : "" },
+        { "IF YOU WANT TO AVOID LOSING CARD GAMES, NEVER CHALLENEGE ANYONE!" : "" },
+        { "SOME STUDENTS ARE HERE AT ALL TIMES WHILE OTHERS APPEAR UNDER THE RIGHT CONDITIONS." : "" },
+        { "IF YOU WANT TO WIN CARD GAMES, HAVE A HIGHER SCORE THAN YOUR OPPONENT!" : "" },
+        { "IF YOU LOSE TOO MANY CARDS, LOOK AT THE GROUND." : "" },
+        { "SOMEONE MAY HAVE DROPPED ONE!" : "" },
+
+        { "IT'S LOCKED." : "" },
+        { "MAYBE IT WILL UNLOCK IF THIS BUILDING BEGINS TO FLY." : "" },
+
+        { "THERE IS A FAMOUS MOVIE THAT INVOLVES A KNIGHT SAVING A SORCERESS FROM A DRAGON." : "" },
+        { "THIS MOVIE HAS INSPIRED MANY A BOY TO BECOME A SORCERESS' KNIGHT." : "" },
+
+        { "A METHOD EXISTS TO ALLOW ANY PERSON TO USE MAGIC." : "" },
+        { "HOWEVER, THIS METHOD IS KNOWN TO CAUSE MEMORY LOSS." : "" },
+
+        { "THIS SCHOOL'S CREATION WAS SPURRED ON BY A WARNING FROM A TIME TRAVELER." : "" },
+        { "THEREFORE, THIS SCHOOL'S EXISTENCE IS A PARADOX." : "" },
+
+        { "THE HEADMASTER HAS RIGHTFULLY BEEN ACCUSED OF NOT CONCERNING HIMSELF WITH PROFITABILITY." : "" },
+        { "THIS IS BECAUSE HIS GOAL IS SOLELY TO DEFEAT A SORCERESS. IT IS NOT A BUSINESS." : "" },
+
+        { "THE LUNAR WORLD IS A WORLD OF MONSTERS." : "" },
+
+        { "THERE ARE IMMENSELY-POWERFUL DINOSAURS IN THE TRAINING CENTER." : "" },
+        { "THIS IS BECAUSE ITS DESIGN WAS INSPIRED BY A POPULAR DINOSAUR-THEMED MOVIE." : "" },
+
+        { "THERE IS A BRIDGE THAT CONNECTS TWO CONTINENTS WHERE THEY ARE MOST DISTANT." : "" },
+        { "DESPITE THIS, A TEENAGE BOY ONCE WALKED THIS ENTIRE DISTANCE WHILE CARRYING HIS GIRLFRIEND." : "" },
+
+
+
+
+
+        { "SIT IN YOUR SEAT IN THE SOUTHWEST CLASSROOM." : "" },
+        { "TALK TO THE HEADMASTER ON THE THIRD FLOOR." : "" },
+        { "TALK TO THE INSTRUCTOR IN THE CLASSROOM NEAREST THE BALLROOM." : "" },
+        { "TALK TO THE CHEF IN THE CAFETERIA IN THE NORTHWEST OF THE FIRST FLOOR." : "" },
+        { "TALK TO THE HEAD OF THE FESTIVAL COMMITEE IN THE QUAD ON THE WEST OF THE FIRST FLOOR." : "" },
+        { "TALK TO THE RESIDENT ASSISTANT IN THE DORMITORY ON THE NORTH OF THE FIRST FLOOR." : "" },
+        { "TALK TO THE NURSE IN THE INFIRMARY IN THE SOUTHWEST OF THE FIRST FLOOR." : "" },
+        { "TALK TO THE LIBRARIAN IN THE LIBRARY IN THE SOUTHEAST ON THE FIRST FLOOR." : "" },
+        { "TALK TO THE SECURITY GUARD AT THE FRONT GATE." : "" },
+        { "TALK TO THE HEADMASTER AGAIN IN HIS OFFICE ON THE THIRD FLOOR." : "" },
+        { "EXPLORE THE BASEMENT." : "" },
+
+
+
+
+
+        { "This cutscene will, in order, spawn an NPC, turn the NPC west, have the player and NPC face each other, display a thought bubble, walk the PC south, walk the PC west, walk the NPC next to the player, turn the PC north, sleep for a second, and despawn the NPC." : "" },
+
+        { "This is a cutscene. I'll face west and east a couple times, end by facing south, and show a yes/no speech bubble." : "" },
+        { "Choose a branch." : "" },
+
+        { "You chose \"YES.\"": "" },
+
+        { "You chose \"NO.\"": "" },
+
+        { "You won a game and this cutscene was triggered upon returning to the overworld screen." : "" },
+        { "This cutscene is a one-off and will only play once." : "" },
+
+        { "This is NOT a one-off cutscene and will play after every win from now on." : "" },
+
+        { "We're going to have a field trip to a volcanic cavern." : "" },
+        { "Have your parents sign a permission slip." : "" },
+        { "You. Since you're an orphan, you'll need to talk to the headmaster for permission." : "" },
+        { "His office is on the third floor." : "" },
+        { "That's rough." : "" },
+        { "As your rival, I'll support you by both helping and insulting you." : "" },
+        { "(I should head to the elevator down the hall.)" : "" },
+
+        { "I see. I see. You need permission for a field trip but do not have a guardian." : "" },
+        { "I would not be comfortable making this decision alone." : "" },
+        { "You will need to get 8 badg- permission slips from 8 different gym lea- school staff members." : "" },
+        { "You can start with the instructor in the northeastern classroom, the one nearest the ballroom." : "" },
+
+        { "You win. You have my permission." : "" },
+
+        { "Your card skills are so impressive I've decided you can go on the field trip." : "" },
+        { "As an apology for the wild goose chase, I'll give you permission to go to the basement too." : "" },
+
+        { "The headmaster said to talk to the chef. You gotta figure she's in the cafeteria on the first floor, right?" : "" },
+        { "The headmaster said to talk to the head of the festival committee. I think she's in the quad." : "" },
+        { "The headmaster said to talk to the resident assistant. He's probably in the dorms like always." : "" },
+        { "The headmaster said to talk to the nurse. So go to the infirmary, I guess. Not the first time I sent you there, huh?" : "" },
+        { "The headmaster said to talk to the librarian. Just so you know, chicken-wuss, librarians are usually in a library." : "" },
+        { "The headmaster said to talk to the front gate guard. And since he's outside, you're allowed to go through the reception gate now." : "" },
+        { "The headmaster wants to talk with you." : "" },
+
+        { "Will you deliver this love letter to a boy I have a crush on?" : "" },
+        { "I think he's near the first floor directory." : "" },
+
+        { "I think he went somewhere to nap." : "" },
+
+        { "I think he was invited to some kind of celebration." : "" },
+
+        { "I think he's deep in the forest." : "" },
+
+        { "Thanks for delivering my letters. Please accept this card." : "" },
+
+        { "A love letter? What? Who? A girl with pigtails? Well, I guess I can read it..." : "" },
+
+        { "Another letter? The first one was nice. I'll read it. Let her know for me." : "" },
+
+        { "I'm starting to look forward to these letters. Thanks." : "" },
+
+        { "Alright, I've decided. I'm going to read this and then talk to her." : "" },
+
+        { "I'm the Card Club's Jack. You appear to be a worthy opponent." : "" },
+        { "If you love cards as much as us, challenge the other Card Club members. There are seven others." : "" },
+
+        { "There are still six of us left." : "" },
+        { "There are still five of us left." : "" },
+        { "There are still four of us left." : "" },
+        { "There are still three of us left." : "" },
+        { "There are still two of us left." : "" },
+        { "There is still one of us left." : "" },
+
+        { "Wow, all of us lost, huh? Here, you've earned this." : "" },
+
+        { "Quiz time!" : "" },
+        { "Get it right, and get my friends' quizzes right, and we'll give you something." : "" },
+        { "Jupiter is the largest planet in our solar system." : "" },
+
+        { "Sorry! Bad call!" : "" },
+
+        { "Get it right and we'll give you something." : "" },
+
+        { "A byte is defined as a group of eight bits." : "" },
+
+        { "The fourth-order derivative of sine is negative sine." : "" },
+
+        { "Every three-dimensional rotation is represented by two quaternions." : "" },
+
+        { "You're absolutely correct!" : "" },
+        { "My friends have quizzes for you too." : "" },
+
+        { "Now you have to start over. Go take the first quiz again." : "" },
+
+        { "Oh, hey, would you like to have these?" : "" },
+        { "My brother gave me these cards but they're really not my thing. You can have them if you'd like." : "" },
+        { "What? How do you play a card game?" : "" },
+        { "Hmmm, I think it'd be best to look at the card game explanation in the Tutorial. I don't know much about it, really." : "" },
+        { "If you want to play cards with someone, talk to them with the Challenge button or right-click. Everyone is a card player." : "" },
+        { "(Received 7 cards.)" : "" },
+
+        { "Games involve 2 players, each holding 5 cards. You start by choosing your cards." : "" },
+        { "However, if the Random rule is enabled, cards are randomly chosen from your deck instead." : "" },
+        { "Each turn, you or your opponent will select 1 card from a hand of 5." : "" },
+        { "With a card selected, a slot on the board is selected." : "" },
+        { "When a card is placed on the board, it may flip the cards it touches." : "" },
+        { "The ranks (numbers) facing each other are compared. If the your card's is greater than the opponent's, the other card becomes yours. You get 1 point and the opponent loses 1." : "" },
+        { "This Rank rule is always on. All other rules are optional." : "" },
+        { "However, some opponents can ignore your settings and forcibly enable a rule." : "" },
+        { "The Elemental rule compares a card's element with the board's." : "" },
+        { "If the elements match, the card's ranks increase by one. If not, they decrease by one. The icon on the bottom-left shows which." : "" },
+        { "Nothing happens if the board slot lacks an element." : "" },
+        { "The Plus rule adds adjacent ranks. If their sums are the same, both cards become yours." : "" },
+        { "Here, 5 + 1 and 2 + 4 have the same sum." : "" },
+        { "The Plus rule still applies even if only 1 of the adjacent cards is yours." : "" },
+        { "The Same rule compares adjacent ranks. If the ranks facing each other are the same, both cards become yours." : "" },
+        { "Here, 2 is facing 2 and 6 is facing 6." : "" },
+        { "The Same rule still applies even if only 1 of the adjacent cards is yours." : "" },
+        { "The Same Wall rule extends the Same rule by treating the wall/edge of the board as an A rank." : "" },
+        { "Here, 2 is facing 2 and A is facing the wall which is treated as an A rank." : "" },
+        { "The Combo rule causes a flip by the Plus, Same, or Same Wall rule to become its own play." : "" },
+        { "Here, 2 cards were flipped by the Same rule. The top card then flipped another card by the Rank rule." : "" },
+        { "Finally, the Sudden Death rule causes the game to continue until there is a winner. If a game ends in a draw, it restarts." : "" },
+        { "However, the game doesn't restart with the same hands. The cards you and your opponent owned at the end of the previous round will become your hands." : "" },
+        { "If the game doesn't end in a draw, the winner may choose to take 1 card from the loser." : "" },
+        { "After this, or if there was a draw, you will be returned to the overworld." : "" },
+
+        { "Thanks for finding me! I saw the route you took to get here and think I can find my way out now." : "" },
+        { "Let me repay you. Here, you can have this card." : "" },
+
+        { "Hey you! You've been here for quite a while now!" : "" },
+        { "Can you leave? I don't want to draw attention to myself." : "" },
+        { "I have a field exam that I'm not ready for." : "" },
+        { "But I have a strategy, if I hide inside here the instructor won't find me." : "" },
+        { "I've been hiding for six hours now. So leave and don't tell anyone I'm here!" : "" },
+        { "Take this card and go!" : "" },
+
+        { "Myuu!" : "" },
+
+        { "Sorry but you don't have permission to pass through here." : "" },
+
+
+
+
+
+        { "This is a chat test." : "" },
+        { "Second line." : "" },
+
+        { "That's rough, chicken-wuss." : "" },
+
+        { "You'll need to talk to the headmaster on the third floor." : "" },
+        { "Some people have a one-of-a-kind card." : "" },
+        { "If you beat them, you can take it." : "" },
+
+        { "Still playin', chicken-wuss?" : "" },
+        { "You should explore the basement." : "" },
+
+        { "You need to ask eight school staff members for permission." : "" },
+        { "Try asking the instructor in the classroom nearest the ballroom." : "" },
+        { "Try asking the chef." : "" },
+        { "Try asking the head of the festival committee." : "" },
+        { "Try asking the resident assistant." : "" },
+        { "Try asking the nurse." : "" },
+        { "Try asking the librarian." : "" },
+        { "Try asking the front gate security guard." : "" },
+        { "After some thought, I've realized you really only need my permission so the rest were pointless." : "" },
+        { "Beat me and you've got it." : "" },
+        { "You're free to go to the basement. The elevator can take you there." : "" },
+
+        { "We're waiting for the dance to start!" : "" },
+
+        { "Open the menu to see your Cards or the Tutorial." : "" },
+
+        { "Need permission for a field trip? Beat me in a card game and it's yours." : "" },
+
+        { "Some students inconsiderately block the hallways but they eventually move." : "" },
+
+        { "The four students at that table are quizzing others." : "" },
+        { "\"What is your name?\", \"What is the capital of Assyria?\"" : "" },
+        { "Maybe there's a reward for getting them right." : "" },
+
+        { "I love trains." : "" },
+
+        { "There's something weird about the corner of this room." : "" },
+
+        { "You know how some people have really prominent veins?" : "" },
+        { "Nurses like them." : "" },
+
+        { "The following acts are prohibited within the library: talking loudly, eating, drinking, and brooding." : "" },
+
+        { "Did you think you'd be allowed to go to the cavern now?" : "" },
+        { "Sorry, it doesn't exist. That's too much artwork." : "" },
+
+        { "No students are allowed past here yet." : "" },
+
+        { "Thanks for agreeing to deliver my letter." : "" },
+        { "Thanks for delivering all of my love letters." : "" },
+        { "We're married now." : "" },
+
+        { "Please tell her I got the letter." : "" },
+        { "I really like her." : "" },
+        { "Not as much as I like hot dogs, but it's close." : "" },
+
+        { "Hey, have you heard? There is a card club here." : "" },
+        { "They're looking for worthy oppponents day and night." : "" },
+        { "Joker spends a lot of his time training. Find him and challenge him." : "" },
+        { "Club is always lingering midway between the cafeteria and quad." : "" },
+        { "Diamond likes to hang around Jack." : "" },
+        { "Spade has a friend that likes to teach people about cards without asking. They're probably together." : "" },
+        { "Queen works with the headmaster." : "" },
+        { "You've probably met King. She's a doctor." : "" },
+        { "Who's Master King? She's an instructor." : "" },
+        { "Not your instructor, but the one next door." : "" },
+        { "Congrats! You beat the whole card club." : "" },
+
+        { "Man, I love cards." : "" },
+
+        { "I study stuff as the headmaster's aide." : "" },
+        { "We recently discovered memory loss is a possible side effect of... what was it again?" : "" },
+
+        { "Being the school doctor is a busy job." : "" },
+        { "Can't you kids just not get sick? Is that so hard?" : "" },
+
+        { "Tomorrow's lesson covers underwater basket weaving." : "" },
+
+        { "We work together to buy all the hot dogs before this one blond guy can get any." : "" },
+
+        { "Sonoran hot dogs are my favorite." : "" },
+
+        { "Do ya think ya'd still like hot dogs if you knew what's in 'em?" : "" },
+
+        { "Who cares if hot dogs are sandwiches or not? They taste good so I eat them." : "" },
+
+        { "One of my favorite games has cities with names like \"Cerulean\" and \"Lavender.\"" : "" },
+        { "It was years, decades even, before I realized they were all color references." : "" },
+
+        { "I'm on guard duty." : "" },
+        { "Gee, I'm thirsty." : "" },
+
+        { "ooh......aaah.........aghhhh......" : "" },
+
+        { "I dreamt I was a moron..." : "" },
+
+        { "You can find out things about the past that you never knew." : "" },
+        { "And from what you've learned, you may see some things differently in the present." : "" },
+        { "You're the one that changes. Not the past." : "" },
+
+        { "He's not dead." : "" },
+        { "It was just ice magic he'd survived a hundred times before and it clearly hit him in the shoulder anyway." : "" },
+
+        { "Spandex: it's a privilege, not a right." : "" },
+
+        { "My grandpa's deck has no pathetic cards." : "" },
+
+        { "When playing a video game, just forget words like \"how\" or \"why.\" You'll be happier that way." : "" },
+        { "Is there a town with a dozen people but only two houses and one bed between them? Don't worry about it." : "" },
+
+        { "16 just held such better days. Days when I still felt alive." : "" },
+        { "I couldn't wait 'til I got home. To pass the time in my room alone." : "" },
+
+        { "It's just a bad day, not a bad life." : "" },
+
+        { "I want wings." : "" },
+
+        { "Memories are nice, but that's all they are." : "" },
+
+        { "I once found a magical lamp with a demon inside." : "" },
+        { "Where'd I find it? Don't worry about that." : "" },
+
+        { "I guess even if you force back what was lost, it still won't be the way it was." : "" },
+
+        { "Technology is so cool. Things get faster, easier, and just better over time." : "" },
+        { "Except the web and printers. They get worse." : "" },
+
+        { "This school is so peaceful." : "" },
+        { "What if there was a school that taught kids to be soldiers?" : "" },
+        { "That would be messed up." : "" },
+
+        { "I've heard seeking nostalgia means you're unhappy with your current life." : "" },
+        { "I replay and rewatch things from my childhood all the time." : "" },
+        { "Am I okay?" : "" },
+
+        { "I hate having nothing to do. It gets me thinking too much." : "" },
+
+        { "Motivation seems like a good thing. The problem is you don't have it when you need it." : "" },
+        { "Discipline is better." : "" },
+
+        { "The cafeteria always runs out of hot dogs. Why don't they just make more?" : "" },
+
+        { "Spend your money on the things money can buy. Spend your time on the things money can't buy." : "" },
+
+        { "I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others." : "" },
+
+        { "For those who come after." : "" },
+        { "You know, hobbies don't always have to be useful." : "" },
+        { "I'm enjoying the uselessness of today and readying my usefulness for tomorrow." : "" },
+        { "Parry it!" : "" },
+        { "Men trip not on mountains, they stumble upon stones." : "" },
+        { "GET OUT OF MY WAY." : "" },
+        { "I am clearly a TURTLE." : "" },
+        { "For those who come after, right?" : "" },
+        { "My, what lovely feet." : "" },
+        { "Great art is both a window and a mirror. Whether it's your mask or theirs." : "" },
+        { "We must accept things as they ARE, not as we want them to be." : "" },
+        { "Life keeps forcing cruel choices." : "" },
+        { "Your friends speak truth, and it changes nothing." : "" },
+        { "You're okay." : "" },
+        { "So here I write my final message. Bare naked muscle will save the world!" : "" },
+
+        { "If you want to improve, be content to be thought foolish and stupid." : "" },
+
+        { "If you think and worry too much, everything tends to turn bad." : "" },
+
+        { "My house, there's like 256 cats, yeah." : "" },
+        { "Yeah, but what's weird is I can't count no more than that." : "" },
+
+        { "To tell you the truth... I worry too much about what others think of me." : "" },
+
+        { "Thanks again for finding me!" : "" },
+
+        { "...Whatever." : "" },
+
+        { "........" : "" },
+
+        { "No more hot dogs today." : "" },
+
+        { "The guy ahead is tough. You should save." : "" },
+
+        { "This guy are sick." : "" },
+
+        { "The \"Random\" rule has spread throughout this region." : "" },
+        { "Scared ya, didn't I?" : "" },
+
+        { "No skateboarding!" : "" },
+
+        { "Three-point turns are hard." : "" },
+
+        { "He's done this before. In a super villain's lair." : "" },
+
+        { "I'm the best looking guy here." : "" },
+
+        { "If your cards are low levels, try using the Plus rule." : "" },
+        { "It can be even more powerful with the Combo rule." : "" },
+
+        { "Did you know you can \"FLY\" to specific places?": "" },
+        { "It's what they call \"fast travel.\"" : "" },
+
+        { "You can choose which rules are used in a card game." : "" },
+        { "People call it \"SETTINGS\" I think." : "" },
+        { "But a handful of people can still insist on specific rules." : "" },
+
+        { "Check out your \"STATUS\" if you're curious about your progress." : "" },
+
+        { "Be careful with who you challenge." : "" },
+        { "Losing a game means losing a card." : "" },
+
+        { "Check \"HINT\" if you don't know what to do." : "" },
+
+        { "Did you know you're allowed to run here?" : "" },
+        { "You can run by holding the cancel button or making it the default speed in \"SETTINGS.\"" : "" },
+
+        { "Your progress is saved automatically when you win, lose, get a new card, and other times." : "" },
+        { "But you can also save whenever you want." : "" },
+
+        { "You can interact with more than just people." : "" },
+        { "There's the map in the main hall and signs and... trash cans if you're a bit odd." : "" },
+
+        { "There's a girl in the library with a crush." : "" },
+        { "She's a bit shy and could probably use some help." : "" },
+
+        { "I met some people in the cafeteria doing something like a game of trivia." : "" },
+        { "I wasn't smart enough though." : "" }
+    ]
+}

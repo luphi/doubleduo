@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="11" height="11" tilewidth="16" tileheight="16" infinite="0" nextlayerid="14" nextobjectid="50">
+ <properties>
+  <property name="maxCardLevel" type="int" value="4"/>
+  <property name="minCardLevel" type="int" value="3"/>
+  <property name="music" value="Amethyst 3.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/parking.tsx"/>
+ <group id="3" name="_Background">
+  <layer id="1" name="Floor and walls" width="11" height="11">
+   <data encoding="base64" compression="zlib">
+   eJxjYGBg4CUSg4AQFswKxMwMDAuAWIEFyGbBo5YLTS0HHrX8JJgrhMdcEJsdijnxuFcQC8blXmLUkmMuDwnmYlOLHmYgcwHgfgxH
+  </data>
+  </layer>
+  <layer id="9" name="Trucks and other objects" width="11" height="11">
+   <data encoding="base64" compression="zlib">
+   eJxjYIAAETQaF+BjYGhA46MARiBmgrKF0dQKo6nlAGJOHPYIoPGBZjYwopmHC+Azl42AuQJImBsqBvMTJeYiA240Pq3NBQC7xwZF
+  </data>
+  </layer>
+ </group>
+ <group id="2" name="_Foreground"/>
+ <objectgroup color="#ff0000" id="4" name="_Walls">
+  <object id="16" x="16" y="0" width="160" height="16"/>
+  <object id="17" x="144" y="16" width="32" height="80"/>
+  <object id="23" x="16" y="16" width="16" height="32"/>
+  <object id="24" x="80" y="16" width="32" height="48"/>
+  <object id="26" x="0" y="0" width="16" height="144"/>
+  <object id="33" x="32" y="80" width="80" height="32"/>
+  <object id="34" x="80" y="112" width="32" height="64"/>
+  <object id="40" x="112" y="96" width="64" height="80"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="13" name="_Items">
+  <object id="49" template="templates/item.tx" name="parkingNorth" x="112" y="16">
+   <properties>
+    <property name="id" type="int" value="53"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="10" name="_Interactables">
+  <object id="32" template="templates/interactable.tx" name="underTheTruck" x="144" y="16">
+   <properties>
+    <property name="type" value="cutscene"/>
+   </properties>
+  </object>
+  <object id="36" template="templates/interactable.tx" name="trashCan3" x="80" y="48"/>
+  <object id="37" template="templates/interactable.tx" name="trashCan2" x="64" y="96"/>
+  <object id="38" template="templates/interactable.tx" name="trashCan1" x="48" y="96"/>
+  <object id="39" template="templates/interactable.tx" name="trashCan0" x="32" y="96"/>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="12" name="_PortalExits">
+  <object id="43" template="templates/portal.tx" name="spawn" x="16" y="160"/>
+  <object id="44" template="templates/portal.tx" name="entrance1" x="16" y="144">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="45" template="templates/portal.tx" name="entrance2" x="16" y="160">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="5" name="_PortalEntrances">
+  <object id="25" template="templates/portal.tx" name="exit1" x="0" y="144" width="16" height="16">
+   <properties>
+    <property name="direction" value="east"/>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="parking_path.tmx"/>
+    <property name="to portal" value="eastEntrance1"/>
+   </properties>
+  </object>
+  <object id="29" template="templates/portal.tx" name="exit2" x="0" y="160" width="16" height="16">
+   <properties>
+    <property name="direction" value="east"/>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="parking_path.tmx"/>
+    <property name="to portal" value="eastEntrance2"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="11" name="_NPCs">
+  <object id="41" template="templates/npc.tx" name="internationalManOfMystery" x="112" y="80">
+   <properties>
+    <property name="is turning" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="42" template="templates/npc.tx" name="fembot" x="128" y="80">
+   <properties>
+    <property name="direction" value="north"/>
+    <property name="is turning" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="47" template="templates/npc.tx" name="definitionOfSlow" x="48" y="16"/>
+ </objectgroup>
+</map>

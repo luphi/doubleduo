@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="5" height="6" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="12">
+ <properties>
+  <property name="maxCardLevel" type="int" value="4"/>
+  <property name="minCardLevel" type="int" value="3"/>
+  <property name="music" value="Amethyst 3.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/infirmary_room.tsx"/>
+ <group id="2" name="_Background">
+  <layer id="1" name="Floor and wall" width="5" height="6">
+   <data encoding="base64" compression="zlib">
+   eJxjYmBgYELDjFDMgMTGJ4aMmRkYFoAwuh50AAA1ZAFh
+  </data>
+  </layer>
+  <layer id="6" name="Furniture and wall decorations" width="5" height="6">
+   <data encoding="base64" compression="zlib">
+   eJxjYIAANiBmgWJOKGYFYnYohgEOBuoAABYMADw=
+  </data>
+  </layer>
+ </group>
+ <objectgroup color="#ff0000" id="3" name="_Walls">
+  <object id="1" x="0" y="0" width="80" height="16"/>
+  <object id="2" x="32" y="16" width="48" height="16"/>
+  <object id="3" x="32" y="32" width="16" height="16"/>
+  <object id="4" x="32" y="80" width="48" height="16"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="8" name="_Items">
+  <object id="11" template="templates/item.tx" name="infirmRoomNe" x="64" y="64">
+   <properties>
+    <property name="id" type="int" value="54"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="7" name="_PortalExits">
+  <object id="8" template="templates/portal.tx" name="spawn" x="0" y="64"/>
+  <object id="9" template="templates/portal.tx" name="entrance" x="16" y="64">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="4" name="_PortalEntrances">
+  <object id="7" template="templates/portal.tx" name="exit" x="0" y="80" width="32" height="16">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="infirmary.tmx"/>
+    <property name="to portal" value="ne room"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="5" name="_NPCs">
+  <object id="10" template="templates/npc.tx" name="dreamer" x="16" y="16"/>
+ </objectgroup>
+</map>

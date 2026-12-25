@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="11" height="9" tilewidth="16" tileheight="16" infinite="0" nextlayerid="13" nextobjectid="43">
+ <properties>
+  <property name="maxCardLevel" type="int" value="4"/>
+  <property name="minCardLevel" type="int" value="3"/>
+  <property name="music" value="Amethyst 3.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/infirmary.tsx"/>
+ <group id="2" name="_Background">
+  <layer id="1" name="Floor, walls, and doors" width="11" height="9">
+   <data encoding="base64" compression="zlib">
+   eJxjYMANmJAwIcAIxcw0UsuI5iYWNJoJi1pGIvFgUQsAN5QAUQ==
+  </data>
+  </layer>
+  <layer id="7" name="Furniture and wall decorations" width="11" height="9">
+   <data encoding="base64" compression="zlib">
+   eJxjYKAO4CBBLfsgUEsJYAViNiL5nEDMhSSHjw8ALcwAeA==
+  </data>
+  </layer>
+  <layer id="8" name="Furniture decorations" width="11" height="9">
+   <data encoding="base64" compression="zlib">
+   eJxjYBi+gB2KqQ24gZiHSD66/fj4ACA0AGk=
+  </data>
+  </layer>
+ </group>
+ <group id="3" name="_Foreground"/>
+ <objectgroup color="#ff0000" id="4" name="_Walls">
+  <object id="2" x="160" y="48" width="16" height="96"/>
+  <object id="4" x="0" y="0" width="112" height="64"/>
+  <object id="23" x="0" y="64" width="32" height="16"/>
+  <object id="24" x="48" y="64" width="16" height="16"/>
+  <object id="25" x="80" y="64" width="32" height="16"/>
+  <object id="26" x="128" y="112" width="32" height="16"/>
+  <object id="27" x="64" y="112" width="32" height="16"/>
+  <object id="28" x="0" y="112" width="32" height="16"/>
+  <object id="29" x="112" y="0" width="48" height="16"/>
+  <object id="30" x="112" y="16" width="16" height="16"/>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="11" name="_Interactables">
+  <object id="22" template="templates/interactable.tx" name="trashCan2" x="112" y="16"/>
+  <object id="40" template="templates/interactable.tx" name="windUpBird" x="0" y="112">
+   <properties>
+    <property name="type" value="npc proxy"/>
+   </properties>
+  </object>
+  <object id="41" template="templates/interactable.tx" name="nurse" x="64" y="112">
+   <properties>
+    <property name="type" value="npc proxy"/>
+   </properties>
+  </object>
+  <object id="42" template="templates/interactable.tx" name="ccKing" x="128" y="112">
+   <properties>
+    <property name="type" value="npc proxy"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="12" name="_PortalExits">
+  <object id="32" template="templates/portal.tx" name="spawn" x="144" y="16">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="33" template="templates/portal.tx" name="entrance" x="144" y="32">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="5" name="_PortalEntrances">
+  <object id="17" template="templates/portal.tx" name="exit" x="160" y="16" width="16" height="32">
+   <properties>
+    <property name="direction" value="west"/>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="infirmary_path.tmx"/>
+    <property name="to portal" value="west entrance"/>
+   </properties>
+  </object>
+  <object id="20" template="templates/portal.tx" name="nw room" x="32" y="64">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="exit type" value="walk one"/>
+    <property name="to map" value="infirmary_room_nw.tmx"/>
+    <property name="to portal" value="entrance"/>
+   </properties>
+  </object>
+  <object id="21" template="templates/portal.tx" name="ne room" x="64" y="64">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="exit type" value="walk one"/>
+    <property name="to map" value="infirmary_room_ne.tmx"/>
+    <property name="to portal" value="entrance"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="10" name="_NPCs">
+  <object id="31" template="templates/npc.tx" name="ccKing" x="128" y="128">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="34" template="templates/npc.tx" name="windUpBird" x="0" y="128">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="35" template="templates/npc.tx" name="nurse" x="64" y="128">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="36" template="templates/npc.tx" name="generic3" x="0" y="80"/>
+  <object id="37" template="templates/npc.tx" name="generic4" x="16" y="80"/>
+  <object id="38" template="templates/npc.tx" name="generic5" x="112" y="32">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="39" template="templates/npc.tx" name="generic6" x="112" y="48">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

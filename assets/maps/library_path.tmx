@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="28" height="24" tilewidth="16" tileheight="16" infinite="0" nextlayerid="12" nextobjectid="50">
+ <properties>
+  <property name="maxCardLevel" type="int" value="4"/>
+  <property name="minCardLevel" type="int" value="2"/>
+  <property name="music" value="Amethyst 3.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/path.tsx"/>
+ <group id="3" name="_Background">
+  <layer id="1" name="Floor and railings" width="28" height="24">
+   <data encoding="base64" compression="zlib">
+   eJy9ld0NwyAMhJ2SJ14oG3S0jtJRMlpHaaskqmUdnE2iRDpFOJgv+AdErn9mp7J63zclkeWnfZzVPKQoryje9NVt1WtSvN4allcO8pBPVusiXhEeFy9vJjzN7MWlAl515CSSv+LkZWn/r4dnc8DiGeGhnFkbqxe0Bsqf3ger00i96JoQ+ffurrqJ2SM8Hc+0+Y5opD7T6rMQPZA0O8h7Er2RLI/V29F4enln1Iu1t3it/vP0AvqGzoNWH1pe72zonR0jvDNVDC87eSwf3rjv+xczRvN6d6HdB+MLsHnypX3YXXl2/q7mRfQBt54ihQ==
+  </data>
+  </layer>
+ </group>
+ <group id="2" name="_Foreground"/>
+ <objectgroup color="#ff0000" id="6" name="_Walls">
+  <object id="27" x="288" y="0" width="16" height="32"/>
+  <object id="28" x="240" y="0" width="16" height="32"/>
+  <object id="29" x="304" y="0" width="144" height="384"/>
+  <object id="32" x="0" y="240" width="304" height="144"/>
+  <object id="34" x="0" y="0" width="240" height="176"/>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="10" name="_PortalExits">
+  <object id="41" template="templates/portal.tx" name="north entrance" x="256" y="16"/>
+  <object id="42" template="templates/portal.tx" name="spawn" x="256" y="192"/>
+  <object id="43" template="templates/portal.tx" name="west entrance 1" x="16" y="176">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="44" template="templates/portal.tx" name="west entrance 2" x="16" y="192">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="45" template="templates/portal.tx" name="west entrance 3" x="16" y="208">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="46" template="templates/portal.tx" name="west entrance 4" x="16" y="224">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="7" name="_PortalEntrances">
+  <object id="22" template="templates/portal.tx" name="west exit 1" x="0" y="176" width="16" height="16">
+   <properties>
+    <property name="direction" value="east"/>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="1f_hall.tmx"/>
+    <property name="to portal" value="library entrance 1"/>
+   </properties>
+  </object>
+  <object id="24" template="templates/portal.tx" name="north exit" x="256" y="0" width="32" height="16">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="library.tmx"/>
+    <property name="to portal" value="entrance"/>
+   </properties>
+  </object>
+  <object id="38" template="templates/portal.tx" name="west exit 2" x="0" y="192" width="16" height="16">
+   <properties>
+    <property name="direction" value="east"/>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="1f_hall.tmx"/>
+    <property name="to portal" value="library entrance 2"/>
+   </properties>
+  </object>
+  <object id="39" template="templates/portal.tx" name="west exit 3" x="0" y="208" width="16" height="16">
+   <properties>
+    <property name="direction" value="east"/>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="1f_hall.tmx"/>
+    <property name="to portal" value="library entrance 3"/>
+   </properties>
+  </object>
+  <object id="40" template="templates/portal.tx" name="west exit 4" x="0" y="224" width="16" height="16">
+   <properties>
+    <property name="direction" value="east"/>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="1f_hall.tmx"/>
+    <property name="to portal" value="library entrance 4"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="11" name="_NPCs">
+  <object id="47" template="templates/npc.tx" name="disciplineNotMotivation" x="256" y="224">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="48" template="templates/npc.tx" name="generic0" x="288" y="224">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="49" template="templates/npc.tx" name="generic1" x="272" y="224">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

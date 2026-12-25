@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="24" height="19" tilewidth="16" tileheight="16" infinite="0" nextlayerid="13" nextobjectid="36">
+ <properties>
+  <property name="maxCardLevel" type="int" value="6"/>
+  <property name="minCardLevel" type="int" value="4"/>
+  <property name="music" value="Amethyst 3.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/training_deck.tsx"/>
+ <group id="2" name="_Background">
+  <layer id="1" name="Ground floor" width="24" height="19">
+   <data encoding="base64" compression="zlib">
+   eJxjYmBgYBrFo3gUj+JBiAmBUfNHtvm0BgAl1AMB
+  </data>
+  </layer>
+  <layer id="7" name="Trees" width="24" height="19">
+   <data encoding="base64" compression="zlib">
+   eJxjYWBgYKEh5qAxpqXbR90/6v5R9w+s+wkBSt1PCIy6f3C7n9YAANMtCQE=
+  </data>
+  </layer>
+  <layer id="8" name="Deck floor" width="24" height="19">
+   <data encoding="base64" compression="zlib">
+   eJxjYBgFo2AUjILBCRgJ4FHzR82nJQAAT4AAMQ==
+  </data>
+  </layer>
+  <layer id="6" name="Railings and trash cans" width="24" height="19">
+   <data encoding="base64" compression="zlib">
+   eJxjYBgFo2AUjALSARsQsxLAQDUN5JrPDsTMeOSZIWooMp8INaPmD1HzqQEAzPYEDw==
+  </data>
+  </layer>
+ </group>
+ <group id="10" name="_Foreground"/>
+ <objectgroup color="#ff0000" id="3" name="_Walls">
+  <object id="2" x="0" y="0" width="384" height="192"/>
+  <object id="3" x="352" y="176" width="16"/>
+  <object id="5" x="256" y="192" width="128" height="112"/>
+  <object id="11" x="0" y="192" width="128" height="112"/>
+  <object id="23" x="128" y="192" width="16" height="16"/>
+  <object id="24" x="240" y="192" width="16" height="16"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="12" name="_Items">
+  <object id="35" template="templates/item.tx" name="trainingDeckNorthwest" x="144" y="192">
+   <properties>
+    <property name="id" type="int" value="45"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="9" name="_Interactables">
+  <object id="25" template="templates/interactable.tx" name="trashCan1" x="128" y="192"/>
+  <object id="28" template="templates/interactable.tx" name="trashCanMan" x="240" y="192">
+   <properties>
+    <property name="condition" value="numCard108 &lt; 1"/>
+    <property name="type" value="cutscene"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="11" name="_PortalExits">
+  <object id="29" template="templates/portal.tx" name="entrance 1" x="176" y="272">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="30" template="templates/portal.tx" name="entrance 2" x="192" y="272">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="31" template="templates/portal.tx" name="spawn" x="176" y="272"/>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="4" name="_PortalEntrances">
+  <object id="15" template="templates/portal.tx" name="exit" x="128" y="288" width="128" height="16">
+   <properties>
+    <property name="direction" value="north"/>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="training.tmx"/>
+    <property name="to portal" value="north entrance"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="5" name="_NPCs">
+  <object id="27" template="templates/npc.tx" name="pigtailBoy" x="192" y="192">
+   <properties>
+    <property name="condition" value="pigtailChapter == 7 || pigtailChapter == 8"/>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="32" template="templates/npc.tx" name="insecureTeenBoy" x="128" y="240">
+   <properties>
+    <property name="is turning" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="33" template="templates/npc.tx" name="generic7" x="240" y="240">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="34" template="templates/npc.tx" name="generic8" x="240" y="224">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

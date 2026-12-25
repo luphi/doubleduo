@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<template>
+ <object width="16" height="16">
+  <properties>
+   <property name="condition" value="default"/>
+   <property name="direction" value="south"/>
+   <property name="is roaming" type="bool" value="false"/>
+   <property name="is turning" type="bool" value="false"/>
+   <property name="roam distance" type="int" value="0"/>
+  </properties>
+ </object>
+</template>

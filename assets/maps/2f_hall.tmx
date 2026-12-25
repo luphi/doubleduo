@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="41" height="34" tilewidth="16" tileheight="16" infinite="0" parallaxoriginx="-384" parallaxoriginy="-704" nextlayerid="20" nextobjectid="104">
+ <properties>
+  <property name="maxCardLevel" type="int" value="1"/>
+  <property name="minCardLevel" type="int" value="1"/>
+  <property name="music" value="Amethyst 1.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/hall.tsx"/>
+ <group id="5" name="_Background">
+  <layer id="1" name="Floor, walls, the (non) view of the first floor" width="41" height="34">
+   <data encoding="base64" compression="zlib">
+   eJztl00KwjAUhIMiCN30DO50kV7Ro3hUAyYQArGT8f200oGPbDrkW/SV1xD2myWEVwHt3NKzhYVg1DEmLvlEc06c8hkJRlPfx3QYLB0ZLB0ZLB2ZSDoyc4rMsaQjM6fIHEs6XhX4J8feu+Lh2HNp35FHPj0c6/tr0O8Wcl+bUcdfv60jbqirtiMT1rEXD8fRrDmmeYP3qfh5/unl+M21uHk59lxjWHezdixM2e2ezwnoWDvOTWc+HA9HRUfPDrKbobu/VgfZzdDdX6LD7mbMHqLdqbtWsI5bYQ/R+LeXRuPfXpo3quaNYg==
+  </data>
+  </layer>
+  <layer id="7" name="Wall decorations" width="41" height="34">
+   <data encoding="base64" compression="zlib">
+   eJzt10EKABAQBVBXcv/L2UoUU5LpvZqsJrP6QyncVIcz0n9aAOQzy/pXmd/fb/8AmbzOV+AfO2+zyB8+2rOaCcilAXwpCuo=
+  </data>
+  </layer>
+ </group>
+ <group id="4" name="_Foreground"/>
+ <objectgroup color="#ff0000" id="2" name="_Walls">
+  <object id="3" x="144" y="96" width="368" height="224"/>
+  <object id="4" x="336" y="320" width="176" height="16"/>
+  <object id="5" x="352" y="336" width="160" height="112"/>
+  <object id="6" x="144" y="320" width="176" height="16"/>
+  <object id="7" x="144" y="336" width="160" height="112"/>
+  <object id="39" x="560" y="256" width="96" height="176"/>
+  <object id="41" x="0" y="256" width="96" height="176"/>
+  <object id="42" x="80" y="432" width="16" height="16"/>
+  <object id="43" x="0" y="432" width="64" height="16"/>
+  <object id="44" x="80" y="192" width="16" height="16"/>
+  <object id="45" x="0" y="192" width="64" height="16"/>
+  <object id="46" x="560" y="192" width="16" height="16"/>
+  <object id="47" x="592" y="192" width="64" height="16"/>
+  <object id="48" x="560" y="432" width="16" height="16"/>
+  <object id="49" x="592" y="432" width="64" height="16"/>
+  <object id="50" x="0" y="496" width="656" height="48"/>
+  <object id="51" x="560" y="0" width="96" height="192"/>
+  <object id="52" x="0" y="0" width="96" height="192"/>
+  <object id="53" x="96" y="0" width="208" height="48"/>
+  <object id="54" x="144" y="48" width="160" height="48"/>
+  <object id="55" x="352" y="0" width="208" height="48"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="19" name="_Items">
+  <object id="100" template="templates/item.tx" name="2fHallWest" x="0" y="240">
+   <properties>
+    <property name="id" type="int" value="54"/>
+   </properties>
+  </object>
+  <object id="101" template="templates/item.tx" name="2fHallNorthwest" x="128" y="48">
+   <properties>
+    <property name="id" type="int" value="37"/>
+   </properties>
+  </object>
+  <object id="103" template="templates/item.tx" name="2fHallSoutheast" x="640" y="464">
+   <properties>
+    <property name="id" type="int" value="54"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="15" name="_Interactables">
+  <object id="59" template="templates/interactable.tx" name="butSeriouslyHowCanItFly" x="112" y="32"/>
+ </objectgroup>
+ <objectgroup color="#ffff00" id="17" name="_Traps">
+  <object id="69" template="templates/trap.tx" name="tutorialOverworld" x="320" y="336">
+   <properties>
+    <property name="condition" value="chapter &lt; 2"/>
+   </properties>
+  </object>
+  <object id="83" template="templates/trap.tx" name="bossHint0" x="544" y="208" width="16" height="48">
+   <properties>
+    <property name="condition" value="chapter == 4"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="18" name="_PortalExits">
+  <object id="77" template="templates/portal.tx" name="ballroom entrance 1" x="304" y="16"/>
+  <object id="78" template="templates/portal.tx" name="ballroom entrance 2" x="320" y="16"/>
+  <object id="79" template="templates/portal.tx" name="ballroom entrance 3" x="336" y="16"/>
+  <object id="80" template="templates/portal.tx" name="spawn" x="320" y="464"/>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="3" name="_PortalEntrances">
+  <object id="30" template="templates/portal.tx" name="elevator" x="320" y="320">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="exit type" value="walk one"/>
+    <property name="to map" value="elevator.tmx"/>
+    <property name="to portal" value="entrance"/>
+   </properties>
+  </object>
+  <object id="36" template="templates/portal.tx" name="sw classroom" x="64" y="432">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="exit type" value="walk one"/>
+    <property name="to map" value="classroom_sw.tmx"/>
+    <property name="to portal" value="entrance"/>
+   </properties>
+  </object>
+  <object id="56" template="templates/portal.tx" name="nw classroom" x="64" y="192">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="exit type" value="walk one"/>
+    <property name="to map" value="classroom_nw.tmx"/>
+    <property name="to portal" value="entrance"/>
+   </properties>
+  </object>
+  <object id="57" template="templates/portal.tx" name="ne classroom" x="576" y="192">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="exit type" value="walk one"/>
+    <property name="to map" value="classroom_ne.tmx"/>
+    <property name="to portal" value="entrance"/>
+   </properties>
+  </object>
+  <object id="58" template="templates/portal.tx" name="se classroom" x="576" y="432">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="exit type" value="walk one"/>
+    <property name="to map" value="classroom_se.tmx"/>
+    <property name="to portal" value="entrance"/>
+   </properties>
+  </object>
+  <object id="71" template="templates/portal.tx" name="ballroom exit 1" x="304" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="ballroom.tmx"/>
+    <property name="to portal" value="entrance 1"/>
+   </properties>
+  </object>
+  <object id="72" template="templates/portal.tx" name="ballroom exit 2" x="320" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="ballroom.tmx"/>
+    <property name="to portal" value="entrance 1"/>
+   </properties>
+  </object>
+  <object id="73" template="templates/portal.tx" name="ballroom exit 3" x="336" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="ballroom.tmx"/>
+    <property name="to portal" value="entrance 1"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="16" name="_NPCs">
+  <object id="60" template="templates/npc.tx" name="randomRule" x="624" y="464">
+   <properties>
+    <property name="is roaming" type="bool" value="false"/>
+    <property name="is turning" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="61" template="templates/npc.tx" name="blockadeExMachina0" x="96" y="432">
+   <properties>
+    <property name="condition" value="chapter &lt; 3"/>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="62" template="templates/npc.tx" name="blockadeExMachina1" x="112" y="432">
+   <properties>
+    <property name="condition" value="chapter &lt; 3"/>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="63" template="templates/npc.tx" name="blockadeExMachina2" x="128" y="432">
+   <properties>
+    <property name="condition" value="chapter &lt; 3"/>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="64" template="templates/npc.tx" name="blockadeExMachina3" x="352" y="448">
+   <properties>
+    <property name="condition" value="chapter &lt; 3"/>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="65" template="templates/npc.tx" name="blockadeExMachina4" x="352" y="464">
+   <properties>
+    <property name="condition" value="chapter &lt; 3"/>
+   </properties>
+  </object>
+  <object id="66" template="templates/npc.tx" name="blockadeExMachina5" x="352" y="480">
+   <properties>
+    <property name="condition" value="chapter &lt; 3"/>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="68" template="templates/npc.tx" name="tutorialGuy" x="336" y="336">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="70" template="templates/npc.tx" name="ccSpade" x="336" y="352">
+   <properties>
+    <property name="condition" value="cardClubChapter &gt;= 4"/>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="81" template="templates/npc.tx" name="videoGameMysteries" x="128" y="112">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="82" template="templates/npc.tx" name="rival" x="544" y="192">
+   <properties>
+    <property name="condition" value="chapter == 4"/>
+   </properties>
+  </object>
+  <object id="84" template="templates/npc.tx" name="blockadeExMachina3" x="288" y="448">
+   <properties>
+    <property name="condition" value="chapter == 3"/>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="85" template="templates/npc.tx" name="blockadeExMachina4" x="288" y="464">
+   <properties>
+    <property name="condition" value="chapter == 3"/>
+   </properties>
+  </object>
+  <object id="86" template="templates/npc.tx" name="blockadeExMachina5" x="288" y="480">
+   <properties>
+    <property name="condition" value="chapter == 3"/>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="87" template="templates/npc.tx" name="blockadeExMachina0" x="560" y="448">
+   <properties>
+    <property name="condition" value="chapter == 3"/>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="88" template="templates/npc.tx" name="blockadeExMachina1" x="560" y="464">
+   <properties>
+    <property name="condition" value="chapter == 3"/>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+  <object id="89" template="templates/npc.tx" name="blockadeExMachina2" x="560" y="480">
+   <properties>
+    <property name="condition" value="chapter == 3"/>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="90" template="templates/npc.tx" name="blockadeExMachina6" x="512" y="96">
+   <properties>
+    <property name="condition" value="pigtailChapter &lt; 5"/>
+    <property name="direction" value="north"/>
+    <property name="is turning" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="91" template="templates/npc.tx" name="blockadeExMachina7" x="528" y="96">
+   <properties>
+    <property name="condition" value="pigtailChapter &lt; 5"/>
+    <property name="direction" value="north"/>
+    <property name="is turning" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="92" template="templates/npc.tx" name="blockadeExMachina8" x="544" y="96">
+   <properties>
+    <property name="condition" value="pigtailChapter &lt; 5"/>
+    <property name="direction" value="north"/>
+    <property name="is turning" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="93" template="templates/npc.tx" name="generic3" x="624" y="224">
+   <properties>
+    <property name="is roaming" type="bool" value="true"/>
+    <property name="roam distance" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="94" template="templates/npc.tx" name="generic0" x="0" y="208"/>
+  <object id="95" template="templates/npc.tx" name="generic1" x="16" y="208"/>
+  <object id="96" template="templates/npc.tx" name="generic4" x="128" y="96">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="97" template="templates/npc.tx" name="generic10" x="352" y="48"/>
+  <object id="98" template="templates/npc.tx" name="generic11" x="368" y="48"/>
+  <object id="99" template="templates/npc.tx" name="generic5" x="432" y="448"/>
+ </objectgroup>
+</map>

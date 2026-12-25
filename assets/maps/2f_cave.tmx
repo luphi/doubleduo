@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="50" height="38" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="77">
+ <properties>
+  <property name="music" value="Amethyst 4.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/cave.tsx"/>
+ <group id="2" name="_Background">
+  <layer id="1" name="Floor" width="50" height="38">
+   <data encoding="base64" compression="zlib">
+   eJztw0ENAAAMA6Grf9NzsRckrJqqqqqqqqqq7w9eGgdt
+  </data>
+  </layer>
+  <layer id="3" name="Rocks and ladders" width="50" height="38">
+   <data encoding="base64" compression="zlib">
+   eJztlTsOxDAIRF2nyP2Pu60XMTBkDUV2kEZOgvk8Gyn3WuuWJEmSJOkvFJn1n6zXwZH5L4KRsT1f1308YbcrG1Otx/Z0re8akSEOJsbGdczVXqdyD2xM9f6ezpWXO7Iofn+f5EC5K/Vs73ZWJzk8y+4l6h3138nx6x7mric5kKFzzvZPc9geECPTl+eP8p7msP9ZxFhdLUsHRzZfWZ/Mvuj5NINn2ZwwnFNzhc6P8SN2tE5yMH1Vz2WSw8vt8Szgz/i9750sXj/RviwX812SJEmSpHfrAyZUWQ0=
+  </data>
+  </layer>
+ </group>
+ <objectgroup color="#ff0000" id="4" name="_Walls">
+  <object id="1" x="336" y="160" width="272" height="16"/>
+  <object id="2" x="592" y="176" width="16" height="32"/>
+  <object id="3" x="608" y="208" width="16" height="224"/>
+  <object id="4" x="592" y="352" width="16" height="64"/>
+  <object id="5" x="576" y="384" width="16" height="32"/>
+  <object id="6" x="592" y="320" width="16" height="16"/>
+  <object id="7" x="576" y="224" width="16" height="96"/>
+  <object id="8" x="560" y="192" width="16" height="64"/>
+  <object id="9" x="448" y="192" width="112" height="16"/>
+  <object id="10" x="416" y="192" width="16" height="32"/>
+  <object id="11" x="432" y="224" width="112" height="16"/>
+  <object id="12" x="528" y="240" width="16" height="32"/>
+  <object id="13" x="544" y="272" width="16" height="176"/>
+  <object id="14" x="560" y="432" width="32" height="16"/>
+  <object id="15" x="560" y="336" width="16" height="32"/>
+  <object id="16" x="464" y="240" width="32" height="16"/>
+  <object id="17" x="480" y="256" width="16" height="32"/>
+  <object id="18" x="512" y="288" width="16" height="144"/>
+  <object id="19" x="320" y="288" width="192" height="16"/>
+  <object id="20" x="384" y="304" width="16" height="64"/>
+  <object id="21" x="416" y="320" width="16" height="32"/>
+  <object id="22" x="416" y="368" width="16" height="16"/>
+  <object id="23" x="448" y="320" width="48" height="16"/>
+  <object id="24" x="448" y="336" width="16" height="48"/>
+  <object id="25" x="480" y="336" width="16" height="80"/>
+  <object id="26" x="416" y="432" width="80" height="16"/>
+  <object id="27" x="400" y="400" width="80" height="16"/>
+  <object id="28" x="368" y="384" width="32" height="48"/>
+  <object id="29" x="352" y="320" width="16" height="96"/>
+  <object id="30" x="320" y="304" width="16" height="16"/>
+  <object id="31" x="288" y="320" width="48" height="16"/>
+  <object id="32" x="288" y="336" width="16" height="80"/>
+  <object id="33" x="320" y="352" width="16" height="80"/>
+  <object id="34" x="288" y="432" width="64" height="16"/>
+  <object id="35" x="208" y="416" width="64" height="16"/>
+  <object id="36" x="192" y="384" width="16" height="32"/>
+  <object id="37" x="160" y="432" width="32" height="16"/>
+  <object id="38" x="160" y="352" width="16" height="80"/>
+  <object id="39" x="176" y="256" width="16" height="112"/>
+  <object id="40" x="176" y="224" width="16" height="16"/>
+  <object id="41" x="176" y="176" width="112" height="16"/>
+  <object id="42" x="192" y="208" width="16" height="16"/>
+  <object id="43" x="192" y="192" width="176" height="16"/>
+  <object id="44" x="352" y="208" width="16" height="32"/>
+  <object id="45" x="224" y="224" width="112" height="16"/>
+  <object id="46" x="208" y="240" width="64" height="32"/>
+  <object id="47" x="192" y="304" width="32" height="16"/>
+  <object id="48" x="192" y="288" width="112" height="16"/>
+  <object id="49" x="288" y="256" width="16" height="32"/>
+  <object id="50" x="304" y="256" width="144" height="16"/>
+  <object id="51" x="432" y="272" width="16" height="16"/>
+  <object id="52" x="384" y="240" width="32" height="16"/>
+  <object id="53" x="384" y="176" width="16" height="64"/>
+  <object id="54" x="272" y="160" width="16" height="16"/>
+  <object id="55" x="240" y="320" width="32" height="32"/>
+  <object id="56" x="208" y="352" width="48" height="16"/>
+  <object id="57" x="224" y="336" width="16" height="16"/>
+  <object id="58" x="272" y="368" width="16" height="16"/>
+  <object id="59" x="224" y="384" width="64" height="16"/>
+  <object id="66" x="0" y="0" width="800" height="160"/>
+  <object id="68" x="0" y="448" width="800" height="160"/>
+  <object id="69" x="640" y="160" width="160" height="288"/>
+  <object id="70" x="0" y="160" width="160" height="288"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="7" name="_Items">
+  <object id="73" template="templates/item.tx" name="2fCaveRareCandy" x="160" y="336">
+   <properties>
+    <property name="id" type="int" value="71"/>
+   </properties>
+  </object>
+  <object id="74" template="templates/item.tx" name="2fCaveUltraBall" x="416" y="272">
+   <properties>
+    <property name="id" type="int" value="67"/>
+   </properties>
+  </object>
+  <object id="75" template="templates/item.tx" name="2fCaveFullRestore" x="592" y="304">
+   <properties>
+    <property name="id" type="int" value="48"/>
+   </properties>
+  </object>
+  <object id="76" template="templates/item.tx" name="2fCaveMaxRevive" x="464" y="336">
+   <properties>
+    <property name="id" type="int" value="59"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="6" name="_PortalExits">
+  <object id="72" template="templates/portal.tx" name="spawn" x="192" y="336"/>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="5" name="_PortalEntrances">
+  <object id="60" template="templates/portal.tx" name="2F ladder 1" x="208" y="336">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="to map" value="1f_cave.tmx"/>
+    <property name="to portal" value="1F ladder 1"/>
+   </properties>
+  </object>
+  <object id="61" template="templates/portal.tx" name="2F ladder 2" x="512" y="256">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="to map" value="1f_cave.tmx"/>
+    <property name="to portal" value="1F ladder 2"/>
+   </properties>
+  </object>
+  <object id="62" template="templates/portal.tx" name="2F ladder 3" x="464" y="272">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="to map" value="1f_cave.tmx"/>
+    <property name="to portal" value="1F ladder 3"/>
+   </properties>
+  </object>
+  <object id="63" template="templates/portal.tx" name="2F ladder 4" x="624" y="176">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="to map" value="1f_cave.tmx"/>
+    <property name="to portal" value="1F ladder 4"/>
+   </properties>
+  </object>
+  <object id="64" template="templates/portal.tx" name="2F ladder 5" x="304" y="176">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="to map" value="1f_cave.tmx"/>
+    <property name="to portal" value="1F ladder 5"/>
+   </properties>
+  </object>
+  <object id="65" template="templates/portal.tx" name="2F ladder 6" x="176" y="208">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="to map" value="1f_cave.tmx"/>
+    <property name="to portal" value="1F ladder 6"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

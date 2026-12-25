@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="26" height="30" tilewidth="16" tileheight="16" infinite="0" nextlayerid="11" nextobjectid="35">
+ <properties>
+  <property name="maxCardLevel" type="int" value="4"/>
+  <property name="minCardLevel" type="int" value="3"/>
+  <property name="music" value="Amethyst 3.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/quad.tsx"/>
+ <group id="2" name="_Background">
+  <layer id="1" name="Floor, railings, and walls" width="26" height="30">
+   <data encoding="base64" compression="zlib">
+   eJxjZmBgYB7Fo3gUj2ISMSsBPGoPdswGxOxQGhnDxCg1n5FEzAnEXGiYFvYwIWEWBggYtWfw2ENuOhjFo3gUjwwMAOtNCQ8=
+  </data>
+  </layer>
+  <layer id="6" name="Trees" width="26" height="30">
+   <data encoding="base64" compression="zlib">
+   eJzjYGBg4KAD5qETpodfRv0z6p9R/xAG1PIPITDqH9L8QQyghj+IAaP+IQ8MJv8M1/Jt1D+j/hn1DyoGAA9lGT0=
+  </data>
+  </layer>
+ </group>
+ <group id="3" name="_Foreground"/>
+ <objectgroup color="#ff0000" id="4" name="_Walls">
+  <object id="1" x="336" y="224" width="80" height="16"/>
+  <object id="2" x="336" y="304" width="80" height="16"/>
+  <object id="3" x="0" y="320" width="416" height="160"/>
+  <object id="4" x="176" y="0" width="128" height="160"/>
+  <object id="5" x="304" y="0" width="112" height="224"/>
+  <object id="7" x="144" y="0" width="32" height="224"/>
+  <object id="9" x="0" y="0" width="144" height="320"/>
+  <object id="20" x="176" y="208" width="16" height="16"/>
+  <object id="21" x="208" y="208" width="64" height="16"/>
+  <object id="22" x="288" y="208" width="16" height="16"/>
+  <object id="23" x="208" y="384" width="48"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="10" name="_Items">
+  <object id="33" template="templates/item.tx" name="quadNorthwest" x="176" y="160">
+   <properties>
+    <property name="id" type="int" value="61"/>
+   </properties>
+  </object>
+  <object id="34" template="templates/item.tx" name="quadSouthwest" x="144" y="304">
+   <properties>
+    <property name="id" type="int" value="46"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="8" name="_PortalExits">
+  <object id="24" template="templates/portal.tx" name="entrance 1" x="384" y="240">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="25" template="templates/portal.tx" name="entrance 2" x="384" y="256">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="26" template="templates/portal.tx" name="entrance 3" x="384" y="272">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="27" template="templates/portal.tx" name="entrance 4" x="384" y="288">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="28" template="templates/portal.tx" name="spawn" x="384" y="256"/>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="5" name="_PortalEntrances">
+  <object id="15" template="templates/portal.tx" name="exit 1" x="400" y="240">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="quad_path.tmx"/>
+    <property name="to portal" value="west entrance 1"/>
+   </properties>
+  </object>
+  <object id="16" template="templates/portal.tx" name="exit 2" x="400" y="256">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="quad_path.tmx"/>
+    <property name="to portal" value="west entrance 2"/>
+   </properties>
+  </object>
+  <object id="17" template="templates/portal.tx" name="exit 3" x="400" y="272">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="quad_path.tmx"/>
+    <property name="to portal" value="west entrance 3"/>
+   </properties>
+  </object>
+  <object id="18" template="templates/portal.tx" name="exit 4" x="400" y="288">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="quad_path.tmx"/>
+    <property name="to portal" value="west entrance 4"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="9" name="_NPCs">
+  <object id="29" template="templates/npc.tx" name="blackSwordsman" x="240" y="176">
+   <properties>
+    <property name="is roaming" type="bool" value="true"/>
+    <property name="roam distance" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="30" template="templates/npc.tx" name="festivalCommitteeHead" x="224" y="272">
+   <properties>
+    <property name="direction" value="north"/>
+    <property name="roam distance" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="31" template="templates/npc.tx" name="generic0" x="160" y="240">
+   <properties>
+    <property name="is roaming" type="bool" value="true"/>
+    <property name="roam distance" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="32" template="templates/npc.tx" name="generic8" x="304" y="288">
+   <properties>
+    <property name="is roaming" type="bool" value="true"/>
+    <property name="roam distance" type="int" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

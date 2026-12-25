@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="16" height="16" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="35">
+ <properties>
+  <property name="maxCardLevel" type="int" value="7"/>
+  <property name="minCardLevel" type="int" value="6"/>
+  <property name="music" value="Amethyst 1.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/basement.tsx"/>
+ <group id="2" name="_Background">
+  <layer id="1" name="Floor and walls" width="16" height="16">
+   <data encoding="base64" compression="zlib">
+   eJytk0kOwCAIALFYy8H/n/vUQqIJIWjR1mQOLiMKmgGgMOciF5MZYlIQbPQ+KR8nWB8d39vfrh/5dn7Xj9w5BeJjy21RebbneIsv471R0NfxZ76tn+dX5gC4hTqoq63fKjq+916++N47sP2//NV7a19yu/t/xX0Ad4AEfg==
+  </data>
+  </layer>
+  <layer id="6" name="Ladder" width="16" height="16">
+   <data encoding="base64" compression="zlib">
+   eJxjYKA/4B4AO0fBKBgFmAAAKwQADA==
+  </data>
+  </layer>
+ </group>
+ <objectgroup color="#ff0000" id="3" name="_Walls">
+  <object id="1" x="0" y="0" width="256" height="16"/>
+  <object id="2" x="0" y="240" width="256" height="16"/>
+  <object id="3" x="240" y="16" width="16" height="224"/>
+  <object id="4" x="0" y="16" width="16" height="224"/>
+  <object id="5" x="16" y="176" width="64" height="48"/>
+  <object id="6" x="96" y="192" width="16" height="32"/>
+  <object id="7" x="144" y="192" width="32" height="32"/>
+  <object id="8" x="208" y="192" width="32" height="48"/>
+  <object id="9" x="144" y="144" width="96" height="16"/>
+  <object id="10" x="144" y="96" width="48" height="48"/>
+  <object id="11" x="48" y="96" width="96" height="16"/>
+  <object id="12" x="48" y="128" width="64" height="32"/>
+  <object id="13" x="96" y="112" width="16" height="16"/>
+  <object id="14" x="16" y="64" width="16" height="96"/>
+  <object id="15" x="32" y="32" width="112" height="16"/>
+  <object id="16" x="48" y="48" width="32" height="32"/>
+  <object id="17" x="112" y="48" width="48" height="32"/>
+  <object id="18" x="176" y="16" width="32" height="64"/>
+  <object id="19" x="208" y="32" width="16" height="96"/>
+  <object id="26" x="128" y="80" width="32" height="16"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="8" name="_Items">
+  <object id="33" template="templates/item.tx" name="basementCenter" x="112" y="80">
+   <properties>
+    <property name="id" type="int" value="72"/>
+   </properties>
+  </object>
+  <object id="34" template="templates/item.tx" name="basementSouthwest" x="16" y="224">
+   <properties>
+    <property name="id" type="int" value="68"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="7" name="_PortalExits">
+  <object id="27" template="templates/portal.tx" name="spawn" x="128" y="144"/>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="4" name="_PortalEntrances">
+  <object id="24" template="templates/portal.tx" name="elevator" x="112" y="128" width="32" height="16">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="exit type" value="walk one"/>
+    <property name="to map" value="elevator.tmx"/>
+    <property name="to portal" value="entrance"/>
+   </properties>
+  </object>
+  <object id="25" template="templates/portal.tx" name="ladder" x="208" y="16">
+   <properties>
+    <property name="entry type" value="arrival"/>
+    <property name="to map" value="silver_lobby.tmx"/>
+    <property name="to portal" value="ladder"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="5" name="_NPCs">
+  <object id="28" template="templates/npc.tx" name="generic5" x="128" y="192">
+   <properties>
+    <property name="direction" value="west"/>
+    <property name="is turning" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="29" template="templates/npc.tx" name="generic9" x="224" y="160">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+  <object id="30" template="templates/npc.tx" name="generic8" x="144" y="32"/>
+  <object id="31" template="templates/npc.tx" name="generic4" x="16" y="160"/>
+  <object id="32" template="templates/npc.tx" name="generic6" x="176" y="160">
+   <properties>
+    <property name="is roaming" type="bool" value="true"/>
+    <property name="roam distance" type="int" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

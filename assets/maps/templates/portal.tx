@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<template>
+ <object width="16" height="16">
+  <properties>
+   <property name="entry type" value="none"/>
+   <property name="exit type" value="immediate"/>
+   <property name="direction" value="south"/>
+   <property name="to map" value=""/>
+   <property name="to portal" value=""/>
+  </properties>
+ </object>
+</template>

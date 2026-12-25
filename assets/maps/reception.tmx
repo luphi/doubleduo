@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="7" height="9" tilewidth="16" tileheight="16" infinite="0" nextlayerid="11" nextobjectid="36">
+ <properties>
+  <property name="maxCardLevel" type="int" value="5"/>
+  <property name="minCardLevel" type="int" value="4"/>
+  <property name="music" value="Amethyst 2.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/reception.tsx"/>
+ <group id="2" name="_Background">
+  <layer id="1" name="Floor and railings" width="7" height="9">
+   <data encoding="base64" compression="zlib">
+   eJxjYMANGIGYFYiZGBgWwDArVBwmx4iDT285FjR3skDF8QEADQIELg==
+  </data>
+  </layer>
+  <layer id="4" name="Furniture" width="7" height="9">
+   <data encoding="base64" compression="zlib">
+   eJxjYMANmPGIs+GQwyU+GAEADpQAEw==
+  </data>
+  </layer>
+ </group>
+ <objectgroup color="#ff0000" id="3" name="_Walls">
+  <object id="2" x="0" y="80" width="32" height="64"/>
+  <object id="3" x="80" y="0" width="32" height="144"/>
+  <object id="7" x="16" y="64" width="16" height="16"/>
+  <object id="8" x="0" y="0" width="32" height="64"/>
+ </objectgroup>
+ <objectgroup color="#00ffff" id="8" name="_Interactables">
+  <object id="9" template="templates/interactable.tx" name="receptionGuard" x="16" y="64">
+   <properties>
+    <property name="type" value="npc proxy"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#ffff00" id="10" name="_Traps">
+  <object id="33" template="templates/trap.tx" name="thirstyGuard0" x="32" y="64">
+   <properties>
+    <property name="condition" value="chapter &lt; 8"/>
+   </properties>
+  </object>
+  <object id="34" template="templates/trap.tx" name="thirstyGuard1" x="48" y="64">
+   <properties>
+    <property name="condition" value="chapter &lt; 8"/>
+   </properties>
+  </object>
+  <object id="35" template="templates/trap.tx" name="thirstyGuard2" x="64" y="64">
+   <properties>
+    <property name="condition" value="chapter &lt; 8"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="9" name="_PortalExits">
+  <object id="23" template="templates/portal.tx" name="spawn" x="48" y="48"/>
+  <object id="24" template="templates/portal.tx" name="north entrance 1" x="32" y="16"/>
+  <object id="25" template="templates/portal.tx" name="north entrance 2" x="48" y="16"/>
+  <object id="26" template="templates/portal.tx" name="north entrance 3" x="64" y="16"/>
+  <object id="27" template="templates/portal.tx" name="south entrance 1" x="32" y="112">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="28" template="templates/portal.tx" name="south entrance 2" x="48" y="112">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+  <object id="29" template="templates/portal.tx" name="south entrance 3" x="64" y="112">
+   <properties>
+    <property name="direction" value="north"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="6" name="_PortalEntrances">
+  <object id="11" template="templates/portal.tx" name="north exit 1" x="32" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="1f_hall.tmx"/>
+    <property name="to portal" value="reception entrance 1"/>
+   </properties>
+  </object>
+  <object id="12" template="templates/portal.tx" name="north exit 3" x="48" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="1f_hall.tmx"/>
+    <property name="to portal" value="reception entrance 2"/>
+   </properties>
+  </object>
+  <object id="13" template="templates/portal.tx" name="north exit 3" x="64" y="0">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="1f_hall.tmx"/>
+    <property name="to portal" value="reception entrance 3"/>
+   </properties>
+  </object>
+  <object id="20" template="templates/portal.tx" name="south exit 1" x="32" y="128">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="north entrance 1"/>
+   </properties>
+  </object>
+  <object id="21" template="templates/portal.tx" name="south exit 2" x="48" y="128">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="north entrance 2"/>
+   </properties>
+  </object>
+  <object id="22" template="templates/portal.tx" name="south exit 3" x="64" y="128">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="promenade.tmx"/>
+    <property name="to portal" value="north entrance 3"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00ff00" id="5" name="_NPCs">
+  <object id="6" template="templates/npc.tx" name="receptionGuard" x="0" y="64">
+   <properties>
+    <property name="direction" value="west"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

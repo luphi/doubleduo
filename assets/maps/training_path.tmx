@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.11" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="11" height="11" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="10">
+ <properties>
+  <property name="maxCardLevel" type="int" value="4"/>
+  <property name="minCardLevel" type="int" value="2"/>
+  <property name="music" value="Amethyst 3.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="tilesets/path.tsx"/>
+ <group id="2" name="_Background">
+  <layer id="1" name="Floor and walls" width="11" height="11">
+   <data encoding="base64" compression="zlib">
+   eJxjYKAeYGZgWADDhNSyAjEjlB6KaoXwYHS1wPA4wArlY8PoahmhYrgwsebCMABgnAVW
+  </data>
+  </layer>
+ </group>
+ <objectgroup color="#ff0000" id="3" name="_Walls">
+  <object id="1" x="0" y="0" width="128" height="128"/>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="5" name="_PortalExits">
+  <object id="7" template="templates/portal.tx" name="north entrance" x="144" y="16"/>
+  <object id="8" template="templates/portal.tx" name="spawn" x="144" y="144"/>
+  <object id="9" template="templates/portal.tx" name="west entrance" x="16" y="144">
+   <properties>
+    <property name="direction" value="east"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="4" name="_PortalEntrances">
+  <object id="3" template="templates/portal.tx" name="west exit" x="0" y="128" width="16" height="48">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="1f_hall.tmx"/>
+    <property name="to portal" value="training center entrance"/>
+   </properties>
+  </object>
+  <object id="5" template="templates/portal.tx" name="north exit" x="128" y="0" width="48" height="16">
+   <properties>
+    <property name="entry type" value="intent"/>
+    <property name="to map" value="training.tmx"/>
+    <property name="to portal" value="south entrance"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>
